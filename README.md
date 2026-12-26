@@ -123,4 +123,4 @@ API 1.4 的原生设置页可用 `component-style-select`、`component-override-
 }
 ```
 
-宿主会通过 GitHub API 获取最新正式版、下载地址和 Release asset SHA-256。完整参考见 [GitHub Pages：API 1.4、Fluent 组件画廊与安全边界](http://cnrp-template.cyrene.hk)。
+宿主会通过 GitHub API 获取最新正式版、下载地址和 Release asset SHA-256。完整参考见 [GitHub Pages：API 1.4、Fluent 组件画廊与安全边界](http://cnrp-template.xn--8hvv1o.cn)。
